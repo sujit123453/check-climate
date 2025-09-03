@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌍 CLIMATE NEXUS</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+    
+    <header>
+        <div class="logo">🌍 CLIMATE NEXUS</div>
+        <div class="subtitle">PLANETARY MONITORING SYSTEM</div>
+        <div class="search-container">
+            <input type="text" id="locationSearch" placeholder="🔍 Search location temperature..." />
+            <button id="searchBtn">SCAN</button>
+        </div>
+        <div class="status-bar">
+            <span class="status online">● ONLINE</span>
+            <span class="timestamp">2024.12.19 | 15:42:07 UTC</span>
+        </div>
+    </header>
+
+    <main>
+        <section class="dashboard">
+            <div class="metric-card temperature">
+                <div class="card-header">
+                    <span class="icon">🌡️</span>
+                    <span class="title">GLOBAL TEMP</span>
+                </div>
+                <div class="value">+1.2°C</div>
+                <div class="trend up">↗ +0.3°C this year</div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 75%"></div>
+                </div>
+            </div>
+
+            <div class="metric-card co2">
+                <div class="card-header">
+                    <span class="icon">💨</span>
+                    <span class="title">CO₂ LEVELS</span>
+                </div>
+                <div class="value">421<span class="unit">ppm</span></div>
+                <div class="trend up">↗ +2.1 ppm/year</div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 85%"></div>
+                </div>
+            </div>
+
+            <div class="metric-card ocean">
+                <div class="card-header">
+                    <span class="icon">🌊</span>
+                    <span class="title">SEA LEVEL</span>
+                </div>
+                <div class="value">+3.4<span class="unit">mm/yr</span></div>
+                <div class="trend up">↗ Accelerating</div>
+                <div class="progress-bar">
+                    <div class="progress" style="width: 60%"></div>
+                </div>
+            </div>
+
+            <div class="metric-card ice">
+                <div class="card-header">
+                    <span class="icon">🧊</span>
+                    <span class="title">ARCTIC ICE</span>
+                </div>
+                <div class="value">-13<span class="unit">%/dec</span></div>
+                <div class="trend down">↘ Critical decline</div>
+                <div class="progress-bar">
+                    <div class="progress danger" style="width: 90%"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="data-viz">
+            <div class="holo-panel">
+                <div class="panel-header">
+                    <h3>TEMPERATURE MATRIX</h3>
+                    <div class="controls">
+                        <span class="btn active">1Y</span>
+                        <span class="btn">5Y</span>
+                        <span class="btn">10Y</span>
+                    </div>
+                </div>
+                <div class="holo-display">
+                    <div class="grid-lines"></div>
+                    <div class="data-stream">STREAMING LIVE DATA...</div>
+                </div>
+            </div>
+
+            <div class="holo-panel">
+                <div class="panel-header">
+                    <h3>EMISSION TRACKER</h3>
+                    <div class="controls">
+                        <span class="btn active">REAL</span>
+                        <span class="btn">PRED</span>
+                    </div>
+                </div>
+                <div class="holo-display">
+                    <div class="grid-lines"></div>
+                    <div class="data-stream">ANALYZING PATTERNS...</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="alert-system">
+            <div class="alert-header">
+                <h3>⚡ THREAT ASSESSMENT</h3>
+                <div class="alert-count">2 ACTIVE ALERTS</div>
+            </div>
+            
+            <div class="alert critical">
+                <div class="alert-pulse"></div>
+                <div class="alert-content">
+                    <div class="alert-title">🔥 EXTREME HEAT EVENT</div>
+                    <div class="alert-desc">Multiple regions experiencing record temperatures</div>
+                    <div class="alert-time">ACTIVE • 2 hours ago</div>
+                </div>
+                <div class="alert-level">CRITICAL</div>
+            </div>
+
+            <div class="alert warning">
+                <div class="alert-pulse"></div>
+                <div class="alert-content">
+                    <div class="alert-title">🌊 OCEAN THERMAL ANOMALY</div>
+                    <div class="alert-desc">Sea surface temperatures +0.8°C above baseline</div>
+                    <div class="alert-time">MONITORING • 6 hours ago</div>
+                </div>
+                <div class="alert-level">WARNING</div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <span>NEXUS CLIMATE SYSTEMS © 2024</span>
+            <span class="separator">|</span>
+            <span>CLASSIFIED: LEVEL 3</span>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
